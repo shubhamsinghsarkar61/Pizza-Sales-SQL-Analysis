@@ -1,11 +1,33 @@
-# 🍕 Pizza Sales Data Analysis (SQL)
+# 🍕 Pizza Sales Data Analysis (Excel + SQL)
+
+**End-to-End Data Analysis Project | Real Business Dataset | 13 Analytical Queries**
+
+---
 
 ## 📌 Overview
 
-This project performs an end-to-end sales analysis of a Pizza Sales dataset using MySQL.  
-The objective is to extract actionable business insights related to revenue performance, product demand, category contribution, and time-based sales trends.
+This project performs an end-to-end sales analysis of a Pizza Sales dataset using Microsoft Excel and MySQL.  
+The dataset was first cleaned and prepared in Excel before being analyzed using SQL to extract meaningful business insights.
+
+The objective is to identify revenue trends, product performance, customer demand patterns, and time-based sales behavior to support data-driven decision making.
 
 The dataset contains 21,350+ customer orders recorded in 2015.
+
+---
+
+## 📊 Data Preparation (Excel)
+
+Before importing the dataset into MySQL, data cleaning and preprocessing were performed in Microsoft Excel.
+
+### Cleaning Steps:
+
+- Removed duplicate records  
+- Handled missing and blank values  
+- Standardized column names  
+- Corrected data formatting (Date & Numeric fields)  
+- Verified data consistency and accuracy  
+
+This ensured reliable and accurate analysis in the SQL phase.
 
 ---
 
@@ -24,22 +46,22 @@ A total of 13 structured SQL queries were used to answer these questions.
 
 ## 🛠 Tools & Technologies
 
-- 🗄 MySQL  
-- 📊 SQL (Joins, Aggregations, Subqueries, Window Functions)  
-- 📈 Microsoft Excel (Dataset handling)  
+- Microsoft Excel (Data Cleaning & Preprocessing)  
+- MySQL  
+- SQL (Joins, Aggregations, Subqueries, Window Functions)  
 
 ---
 
 ## 📊 Key Insights
 
-- 📦 Total Orders: 21,350  
-- 💰 Total Revenue: $817K+  
-- 📈 Average Revenue per Order: ~$38  
-- 🍕 Most Ordered Size: Large (L)  
-- ⏰ Peak Sales Hours: 12–1 PM & 5–7 PM  
-- 🏆 Top Revenue Pizza: Thai Chicken Pizza  
-- 📊 Classic category contributes the highest revenue share  
-- 📈 Revenue shows steady cumulative growth across the year  
+- Total Orders: 21,350  
+- Total Revenue: $817K+  
+- Average Revenue per Order: ~$38  
+- Most Ordered Size: Large (L)  
+- Peak Sales Hours: 12–1 PM & 5–7 PM  
+- Top Revenue Pizza: Thai Chicken Pizza  
+- Classic category contributes the highest revenue share  
+- Revenue shows steady cumulative growth across the year  
 
 ---
 
@@ -67,4 +89,4 @@ A total of 13 structured SQL queries were used to answer these questions.
 ## 👨‍💻 Author
 
 Shubham Singh Sarkar  
-Data Analytics | SQL
+Aspiring Data Analyst | SQL | Excel | Business Insights
